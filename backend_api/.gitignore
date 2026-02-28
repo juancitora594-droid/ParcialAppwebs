@@ -1,0 +1,24 @@
+# VS, VS Code, and IDEs
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Environment Variables
+.env
+
+# Publish
+publish/
+[Pp]ublish/
+
+# Visual Studio files
+*.suo
+*.user
+
+# Logs
+*.log
